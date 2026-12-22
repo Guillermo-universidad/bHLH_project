@@ -2,7 +2,7 @@
 
 Group project for the *Introduction to Bioinformatics* course. We study human **NEUROGENIN-2 (NEUROG2)**, a basic helix-loop-helix (bHLH) transcription factor that drives the formation of cortical excitatory neurons, from four angles: how it evolved, how strongly it is conserved by selection, where it is expressed and which genes it binds.
 
-Reference sequence: human NEUROG2, RefSeq `NP_076924.1` / UniProt `Q9H2A3` (272 amino acids). bHLH domain: residues 111–173.dona
+Reference sequence: human NEUROG2, RefSeq `NP_076924.1` / UniProt `Q9H2A3` (272 amino acids). bHLH domain: residues 111–173.
 
 ## What we do
 
